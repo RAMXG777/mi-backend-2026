@@ -1,0 +1,1 @@
+El promedio de total_bill es: 19.785942622950817
